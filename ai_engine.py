@@ -7,7 +7,7 @@ def generate_answer(question, context, history=None):
     try:
 
         api_key = st.secrets.get(
-            "AQ.Ab8RN6LYoPRcGDNZILneNEA18r-wMzGGG4asJ6okQC3XzQP7kQ"
+            "AQ.Ab8RN6LuRQlcYepGM8ztJje0QO_T22fUVqzmXAk-M0zhj2wNQg"
         )
 
         if not api_key:
