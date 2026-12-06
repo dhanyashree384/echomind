@@ -7,7 +7,7 @@ def generate_answer(question, context, history=None):
     try:
 
         api_key = st.secrets.get(
-            "AQ.Ab8RN6LuRQlcYepGM8ztJje0QO_T22fUVqzmXAk-M0zhj2wNQg"
+            "Default Gemini API Key"
         )
 
         if not api_key:
